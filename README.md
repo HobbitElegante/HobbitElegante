@@ -86,7 +86,7 @@ En Visual IQ trabajo en datos, reportería y software web o móvil. Según el pr
 
 <p align="center">
   <img height="195" src="https://github-stats-extended.vercel.app/api?username=HobbitElegante&show_icons=true&theme=dark&hide_border=true&locale=es&custom_title=Actividad%20p%C3%BAblica" alt="Estadísticas públicas de GitHub" />
-  <img height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=HobbitElegante&layout=compact&theme=dark&hide_border=true&locale=es&langs_count=6" alt="Lenguajes en los repositorios públicos" />
+  <img height="195" src="assets/lenguajes.svg" alt="Lenguajes en los repositorios públicos" />
 </p>
 
 <p align="center">
